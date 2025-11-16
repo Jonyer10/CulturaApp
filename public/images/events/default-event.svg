@@ -1,0 +1,12 @@
+<!-- Placeholder SVG para eventos -->
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#f8f9fa"/>
+  <text x="200" y="140" font-family="Arial, sans-serif" font-size="16" fill="#6c757d" text-anchor="middle">
+    Imagen del Evento
+  </text>
+  <text x="200" y="160" font-family="Arial, sans-serif" font-size="14" fill="#adb5bd" text-anchor="middle">
+    400 x 300
+  </text>
+  <circle cx="200" cy="120" r="20" fill="#dee2e6"/>
+  <path d="M190 110 L210 110 L210 130 L190 130 Z M195 115 L205 115 L200 125 Z" fill="#6c757d"/>
+</svg>

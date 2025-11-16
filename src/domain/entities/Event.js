@@ -14,7 +14,7 @@ export class Event {
     this.capacity = capacity
     this.availableTickets = capacity
     this.price = price
-    this.imageUrl = imageUrl
+    this.imageUrl = imageUrl || 'default-event.svg'
     this.createdAt = new Date()
   }
 
@@ -41,5 +41,15 @@ export class Event {
 
   getOccupancyPercentage() {
     return ((this.capacity - this.availableTickets) / this.capacity) * 100
+  }
+
+  // Método para obtener la ruta completa de la imagen
+  getImagePath() {
+    return `/images/events/${this.imageUrl}`
+  }
+
+  // Método para obtener URL de imagen con fallback
+  getImageUrl() {
+    return this.imageUrl ? `/images/events/${this.imageUrl}` : '/images/events/default-event.svg'
   }
 }
